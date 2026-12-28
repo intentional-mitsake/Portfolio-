@@ -1,4 +1,4 @@
-export type Project = {
+export type Book = {
   id: string;
   title: string;
   color: string;
@@ -7,11 +7,18 @@ export type Project = {
   stack: string[];
   repo: string;
   status?: "in-progress";
+  message?: string[]; // email body
+  // some empty books wont be for contact
+  // users can write shiz down and be done
+  // it will be persistent info on that book can be viewed by others
+  // and user gets to choose to leave a name or smth
+  stagnatTxt?: string[]; 
 };
 
 const GH = "https://github.com/intentional-mitsake";
 
-export const projects: Project[] = [
+// main projects
+export const projects: Book[] = [
   {
     id: "charon",
     title: "Charon",
@@ -92,6 +99,16 @@ export const projects: Project[] = [
   },
 ];
 
+export const contactBooks = [
+    {
+    id: "contact-1",
+    title: "Get-In-Touch",
+    color: "#85e843",
+    summary: "Write me a message and it will be delivered via Email.",
+    },
+]
+
+// other shiz with less detail
 export const moreProjects = [
   { title: "NextMove Intention", summary: "Two-player game: guess the chess move your opponent chose.", repo: `${GH}/NextMove-Intention` },
   { title: "Database Backup CLI", summary: "PostgreSQL backup and restore from the command line.", repo: `${GH}/db_shit` },
