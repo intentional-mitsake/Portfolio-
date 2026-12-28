@@ -24,3 +24,18 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.bookshelf-books {
+  --book-height: 14rem;
+  --shelf-height: 0.75rem;
+
+  padding-bottom: var(--shelf-height);
+
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent var(--book-height),
+    #9c7150 var(--book-height),
+    #9c7150 calc(var(--book-height) + var(--shelf-height))
+  );
+}
