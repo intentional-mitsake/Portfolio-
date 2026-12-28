@@ -108,6 +108,15 @@ export const contactBooks = [
     },
 ]
 
+export const stagnatBooks = [
+    {
+    id: "stagnant-1",
+    title: "Pen Down",
+    color: "#e8437a",
+    summary: "Write whatever, others can see.",
+    },
+]
+
 // other shiz with less detail
 export const moreProjects = [
   { title: "NextMove Intention", summary: "Two-player game: guess the chess move your opponent chose.", repo: `${GH}/NextMove-Intention` },
